@@ -3,7 +3,7 @@ cask "pelicanctl" do
   name "pelicanctl"
   desc "Command-line tool for managing servers on the Pelican panel"
   homepage "https://github.com/Lost-Crafters-SMP/pelicanctl"
-  version "0.2.0"
+  version "0.2.1"
 
   livecheck do
     skip "Auto-generated on release."
@@ -14,22 +14,22 @@ cask "pelicanctl" do
   on_macos do
     on_intel do
       url "https://github.com/Lost-Crafters-SMP/pelicanctl/releases/download/v#{version}/pelicanctl_Darwin_x86_64.tar.gz"
-      sha256 "999e9645392fdf0ea4a33f5f68242b47c8c1227a400886da6922beead4889211"
+      sha256 "353f944149aa759c489029d8e8d96eb21075b81b7aa45caf6e20105406b2cf42"
     end
     on_arm do
       url "https://github.com/Lost-Crafters-SMP/pelicanctl/releases/download/v#{version}/pelicanctl_Darwin_arm64.tar.gz"
-      sha256 "3e51d326c411459457696dba7af28a9338fd3c1475d9011ba120ba74a7aac6c8"
+      sha256 "5eeb8f8dca1d93b8b8d922aa2e115a58d3250c14bf4a79c652758804c2bbc48d"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Lost-Crafters-SMP/pelicanctl/releases/download/v#{version}/pelicanctl_Linux_x86_64.tar.gz"
-      sha256 "ebb5e6d425a4431285b91870e7f4890be7d82d8197878015c42b6967f7cc9b7f"
+      sha256 "314725689a3d6ff7d94811ae018ec7a4f22f1ffe99e28720ff0993f7bc1dd1f5"
     end
     on_arm do
       url "https://github.com/Lost-Crafters-SMP/pelicanctl/releases/download/v#{version}/pelicanctl_Linux_arm64.tar.gz"
-      sha256 "0036fd6fa7e4d3f9a6f977ff5ae9bf74d5a5b89318cdea5d446c046c06aafe69"
+      sha256 "d6ebff427f6cfbcb99769274f82f954651efcbd122e6b4a799d37f9387990751"
     end
   end
 
